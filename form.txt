@@ -1,0 +1,126 @@
+Tamaño del hogar: 2
+Número de lámparas: 5
+Número de dispositivos: 8
+Resultado de eficiencia energética: 240.2 kWh
+Fecha y hora: 2026-04-23 19:47:50
+---
+Tamaño del hogar: 1
+Número de lámparas: 3
+Número de dispositivos: 5
+Resultado de eficiencia energética: 125.12 kWh
+Fecha y hora: 2026-04-23 19:48:03
+---
+Tamaño del hogar: 3
+Número de lámparas: 3
+Número de dispositivos: 10
+Resultado de eficiencia energética: 350.12 kWh
+Fecha y hora: 2026-04-23 19:48:45
+---
+Tamaño del hogar: 3
+Número de lámparas: 3
+Número de dispositivos: 5
+Resultado de eficiencia energética: 325.12 kWh
+Fecha y hora: 2026-04-23 19:49:27
+---
+Tamaño del hogar: 3
+Número de lámparas: 3
+Número de dispositivos: 1
+Resultado de eficiencia energética: 305.12 kWh
+Fecha y hora: 2026-04-23 19:49:32
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 10
+Resultado de eficiencia energética: 250.08 kWh
+Fecha y hora: 2026-04-23 19:53:10
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 5
+Resultado de eficiencia energética: 225.08 kWh
+Fecha y hora: 2026-04-23 19:53:23
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 10
+Resultado de eficiencia energética: 250.08 kWh
+Fecha y hora: 2026-04-23 19:53:27
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 5
+Resultado de eficiencia energética: 225.08 kWh
+Fecha y hora: 2026-04-23 19:53:54
+---
+Tamaño del hogar: 1
+Número de lámparas: 4
+Número de dispositivos: 6
+Resultado de eficiencia energética: 130.16 kWh
+Fecha y hora: 2026-04-23 19:55:44
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 1
+Resultado de eficiencia energética: 205.08 kWh
+Fecha y hora: 2026-04-23 19:56:13
+---
+Tamaño del hogar: 3
+Número de lámparas: 0.3
+Número de dispositivos: 1
+Resultado de eficiencia energética: 305.012 kWh
+Fecha y hora: 2026-04-23 19:56:25
+---
+Tamaño del hogar: 2
+Número de lámparas: 0.3
+Número de dispositivos: 0.5
+Resultado de eficiencia energética: 202.512 kWh
+Fecha y hora: 2026-04-23 19:56:31
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 0.5
+Resultado de eficiencia energética: 202.58 kWh
+Fecha y hora: 2026-04-23 19:57:01
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 0.5
+Resultado de eficiencia energética: 202.58 kWh
+Fecha y hora: 2026-04-23 19:57:04
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 0.5
+Resultado de eficiencia energética: 202.58 kWh
+Fecha y hora: 2026-04-23 19:57:11
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 1
+Resultado de eficiencia energética: 205.08 kWh
+Fecha y hora: 2026-04-23 19:57:15
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 5
+Resultado de eficiencia energética: 225.08 kWh
+Fecha y hora: 2026-04-23 19:57:17
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 10
+Resultado de eficiencia energética: 250.08 kWh
+Fecha y hora: 2026-04-23 19:57:20
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 8
+Resultado de eficiencia energética: 240.08 kWh
+Fecha y hora: 2026-04-23 19:57:22
+---
+Tamaño del hogar: 2
+Número de lámparas: 2
+Número de dispositivos: 0.5
+Resultado de eficiencia energética: 202.58 kWh
+Fecha y hora: 2026-04-23 19:59:39
+---

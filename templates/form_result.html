@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  >
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../static/css/style.css">
+  <title>Resultados del Formulario - Calculadora de Eficiencia Energética</title>
+</head>
+<body>
+  <header class="header">
+    <div class="header__text">
+      <h1>Datos Guardados Exitosamente</h1>
+      <p>Su información de eficiencia energética ha sido almacenada</p>
+    </div>
+  </header>
+  <main>
+    {% block content %}
+    <div class="form-result-container">
+      <h2 class="main__title main__title--margin">¡Gracias por usar nuestra calculadora!</h2>
+      <div class="result-message">
+        <p>Sus datos han sido guardados correctamente en nuestro sistema.</p>
+        <p>Los resultados de su cálculo de eficiencia energética están ahora almacenados para análisis futuro.</p>
+      </div>
+      
+      <div class="action-buttons">
+        <a href="/" class="btn btn-primary">Realizar otro cálculo</a>
+        <a href="/form_result" class="btn btn-secondary">Ver datos guardados</a>
+      </div>
+      
+      <div class="data-summary">
+        <h3>📋 Datos Guardados del Formulario:</h3>
+        <div class="data-display">
+          <pre class="form-data-text">{{ form_data }}</pre>
+        </div>
+      </div>
+      
+      <div class="data-summary">
+        <h3>Resumen de lo que se guardó:</h3>
+        <ul class="summary-list">
+          <li>📏 Tamaño del hogar seleccionado</li>
+          <li>💡 Número de lámparas en el hogar</li>
+          <li>🔌 Cantidad de dispositivos eléctricos</li>
+          <li>📊 Resultado de eficiencia energética (kWh)</li>
+          <li>🕐 Fecha y hora del registro</li>
+        </ul>
+      </div>
+    </div>
+    {% endblock %}
+  </main>
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 Calculadora de Eficiencia Energética - Hogares Inteligentes</p>
+    </div>
+  </footer>
+</body>
+</html>
